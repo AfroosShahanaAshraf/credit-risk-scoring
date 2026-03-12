@@ -18,9 +18,8 @@ risk segmentation.
 
 ## Results
 - Best Model: Logistic Regression
-- ROC-AUC Score: [replace with your actual score]
-- Precision-Recall: [replace with your actual score]
-
+- ROC-AUC Score: 0.8033
+- Precision-Recall:  0.93-0.68 
 ## Key Features
 - Data leakage prevention
 - Class imbalance handling using weighted classification
