@@ -1,0 +1,34 @@
+# Credit Risk Scoring System
+
+## Overview
+Predicts loan default probability using machine learning to support 
+credit risk assessment in banking and fintech environments.
+
+## Problem Statement
+Financial institutions need accurate risk assessment to minimize 
+loan defaults while approving legitimate borrowers. This project 
+builds an end-to-end credit scoring model with business-ready 
+risk segmentation.
+
+## Tech Stack
+- Python, Pandas, NumPy
+- Scikit-Learn (Logistic Regression)
+- SHAP (Model Interpretability)
+- Matplotlib, Seaborn
+
+## Results
+- Best Model: Logistic Regression
+- ROC-AUC Score: [replace with your actual score]
+- Precision-Recall: [replace with your actual score]
+
+## Key Features
+- Data leakage prevention
+- Class imbalance handling using weighted classification
+- Threshold tuning for business optimization
+- Risk segmentation (High/Medium/Low)
+- SHAP interpretability for regulatory compliance
+
+## How to Run
+1. Clone the repo
+2. Install requirements: pip install -r requirements.txt
+3. Run the notebook: credit_risk_scoring.ipynb
